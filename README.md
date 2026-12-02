@@ -607,3 +607,9 @@ custom:
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=10,20,30&height=100&section=footer&animation=twinkling"/>
 
 </div>
+
+
+## Screenshots
+
+![favicon.png](favicon.png)
+![social-image.png](social-image.png)
