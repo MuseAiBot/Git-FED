@@ -4,6 +4,8 @@
 ![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
 </div>
 
+> FED-OS profile showcase - the banner home of the FED-OS ecosystem: browser-native AI tools, open-source projects, and cross-platform publishing.
+
 ---
 
 ![MuseAiBot header](docs/header.png)
