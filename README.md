@@ -583,6 +583,8 @@ For the repository's `.github/FUNDING.yml`, use:
 
 ```yaml
 # GitHub Sponsors / funding configuration
+
+![Git-FED](assets/hero.svg)
 # Docs: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository
 
 # Fed-Poster is a free, open-source, MIT-licensed project with no venture

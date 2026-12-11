@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Git-FED, please cite it as below."
+type: software
+title: Git-FED
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "FED-OS profile showcase - the banner home of the FED-OS ecosystem: browser-native AI tools, open-source projects, and cross-platform publishing."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/Git-FED"
+url: "https://museaibot.github.io/Git-FED/"
+license: MIT
+keywords:
+  - fed-os
+  - muse-ai
+  - open-source
+  - museai
+  - museaiagent
+  - museaiagentic
+  - museaiagents
+  - museaibymeta
