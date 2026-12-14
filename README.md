@@ -10,7 +10,7 @@
 
 ![MuseAiBot header](docs/header.png)
 
-<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=10,20,30&height=220&section=header&text=FED-OS🔌&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Building%20a%20Browser-Native%20AI%20Ecosystem&descAlignY=55&descSize=16" alt="FED-OS header banner"/> </div><div align="center"> <img src="https://readme-typing-svg.herokuapp.com/?lines=Open-Source+Ecosystem+Builder;Browser-Native+AI+Tools;Cross-Platform+Publishing;Electron+%7C+Python+%7C+JavaScript;44+Repositories+%26+Growing!&font=Fira+Code&color=6c5ce7&center=true&width=650&height=80&size=18&pause=800" alt="FED-OS animated tagline"/> </div> <div align="center"> <a href="https://github.com/FED-OS" target="_blank"> <img src="https://img.shields.io/badge/GitHub-FED--OS-181717?style=for-the-badge&logo=github&logoColor=white" alt="FED-OS on GitHub"/> </a> <a href="https://discord.gg/za2cNpYrg6" target="_blank"> <img src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the FED-OS Discord"/> </a> <a href="https://fedpromptly.com" target="_blank"> <img src="https://img.shields.io/badge/Website-fedpromptly.com-6c5ce7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="FED-OS website"/> </a> <a href="mailto:business@fedpromptly.com"> <img src="https://img.shields.io/badge/Email-business%40fedpromptly.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email FED-OS"/> </a> </div> <div align="center"> <img src="https://img.shields.io/badge/Open%20Source-%E2%9D%A4%EF%B8%8F-ff69b4?style=for-the-badge" alt="Open source"/> <img src="https://img.shields.io/badge/Repositories-44-7c3aed?style=for-the-badge" alt="44 repositories"/> <img src="https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge" alt="MIT License"/> <img src="https://img.shields.io/badge/Telemetry-Fedpromptly-0ea5e9?style=for-the-badge" alt="No in-app telemetry"/> </div>
+<div align="center">  </div><div align="center"> <img src="https://readme-typing-svg.herokuapp.com/?lines=Open-Source+Ecosystem+Builder;Browser-Native+AI+Tools;Cross-Platform+Publishing;Electron+%7C+Python+%7C+JavaScript;44+Repositories+%26+Growing!&font=Fira+Code&color=6c5ce7&center=true&width=650&height=80&size=18&pause=800" alt="FED-OS animated tagline"/> </div> <div align="center"> <a href="https://github.com/FED-OS" target="_blank"> <img src="https://img.shields.io/badge/GitHub-FED--OS-181717?style=for-the-badge&logo=github&logoColor=white" alt="FED-OS on GitHub"/> </a> <a href="https://discord.gg/za2cNpYrg6" target="_blank"> <img src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the FED-OS Discord"/> </a> <a href="https://fedpromptly.com" target="_blank"> <img src="https://img.shields.io/badge/Website-fedpromptly.com-6c5ce7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="FED-OS website"/> </a> <a href="mailto:business@fedpromptly.com"> <img src="https://img.shields.io/badge/Email-business%40fedpromptly.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email FED-OS"/> </a> </div> <div align="center"> <img src="https://img.shields.io/badge/Open%20Source-%E2%9D%A4%EF%B8%8F-ff69b4?style=for-the-badge" alt="Open source"/> <img src="https://img.shields.io/badge/Repositories-44-7c3aed?style=for-the-badge" alt="44 repositories"/> <img src="https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge" alt="MIT License"/> <img src="https://img.shields.io/badge/Telemetry-Fedpromptly-0ea5e9?style=for-the-badge" alt="No in-app telemetry"/> </div>
 
 
 <p align="center">
@@ -23,8 +23,8 @@ Building an open-source ecosystem for browser-native AI tools and cross-platform
 
 <br/>
 
-<table>          
-<tr>    
+<table>
+<tr>
 <td width="70%">
 
 PromptFED is a growing collection of experiments, utilities, creative systems, and developer tools built around one idea:
@@ -33,8 +33,8 @@ PromptFED is a growing collection of experiments, utilities, creative systems, a
 
 This space explores automation, AI-assisted workflows, publishing, browsers, mirroring, accessibility, visualization, and developer infrastructure.
 
-The aesthetic is neon.  
-The ambition is expansive.  
+The aesthetic is neon.
+The ambition is expansive.
 The mission is practical: **build tools, share knowledge, and widen access.**
 
 </td>
@@ -51,8 +51,8 @@ The mission is practical: **build tools, share knowledge, and widen access.**
 
 <!--chiziqni kodi-->
 
-<img src="https://github.com/user-attachments/assets/2127c7c0-3cbb-41f4-849b-18bed46529ca" 
-     style="width: 100%; height: auto; display: block; margin: 0; padding: 0;" 
+<img src="https://github.com/user-attachments/assets/2127c7c0-3cbb-41f4-849b-18bed46529ca"
+     style="width: 100%; height: auto; display: block; margin: 0; padding: 0;"
      alt="Rainbow Line">
 
 <br/>
@@ -80,8 +80,8 @@ The mission is practical: **build tools, share knowledge, and widen access.**
 
 <!--chiziqni kodi-->
 
-<img src="https://github.com/user-attachments/assets/2127c7c0-3cbb-41f4-849b-18bed46529ca" 
-     style="width: 100%; height: auto; display: block; margin: 0; padding: 0;" 
+<img src="https://github.com/user-attachments/assets/2127c7c0-3cbb-41f4-849b-18bed46529ca"
+     style="width: 100%; height: auto; display: block; margin: 0; padding: 0;"
      alt="Rainbow Line">
 
 <div align="center">
@@ -159,13 +159,13 @@ The mission is practical: **build tools, share knowledge, and widen access.**
 
 ## ☕ Support My Work
 
-<table align="center">          
-<tr>    
+<table align="center">
+<tr>
 
 <td align="center" width="60%">
 
 <a href="https://ko-fi.com/fedpromptly">
-  <img 
+  <img
     src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png"
     width="200"
     alt="Buy Me A Coffee"
@@ -200,7 +200,7 @@ The mission is practical: **build tools, share knowledge, and widen access.**
   &nbsp;&nbsp;&nbsp;
   <a href="https://github.com/FED-OS">
     <img src="https://img.shields.io/badge/GitHub-FED--OS-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a> 
+  </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://github.com/FED-OS?tab=repositories">
     <img src="https://img.shields.io/badge/New_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="New Website" />
@@ -218,8 +218,8 @@ PromptFED is a growing collection of experiments, utilities, creative systems, a
 
 This space explores automation, AI-assisted workflows, publishing, browsers, mirroring, accessibility, visualization, and developer infrastructure.
 
-The aesthetic is neon.  
-The ambition is expansive.  
+The aesthetic is neon.
+The ambition is expansive.
 The mission is practical: **build tools, share knowledge, and widen access.**
 
 ---
@@ -423,7 +423,6 @@ Interested in automation, AI, creative coding, open-source infrastructure, digit
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:00e5ff,45:ff2d95,100:090014" width="100%" alt="Neon animated footer"/>
 
 <sub>Built with curiosity, code, culture, and continuous iteration. ✊🏾</sub>
 
@@ -512,7 +511,6 @@ approach:
 ## 📈 PROMPTFED ACTIVITY
 
 <div align="center">
-
 
 
 </div>
@@ -608,7 +606,6 @@ custom:
 
 **Free software · MIT Licensed · Community Funded · No In-App Telemetry**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=10,20,30&height=100&section=footer&animation=twinkling"/>
 
 </div>
 
